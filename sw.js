@@ -4,7 +4,7 @@
    - Xử lý nút bấm trên thông báo nhắc hẹn (Hoàn thành / Hoãn)
    Khi sửa code app, hãy tăng số VERSION để điện thoại tải bản mới.
    ========================================================= */
-const VERSION = 'v1.2.0';
+const VERSION = 'v1.2.1';
 const FONT_CACHE = 'sotay-fonts'; // font Google đã tải, dùng lại khi offline
 const CACHE = 'sotay-' + VERSION;
 const ASSETS = [

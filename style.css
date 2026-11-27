@@ -56,13 +56,15 @@ html { font-size: calc(16px * var(--scale, 1)); }
 
 /* ---------- 2. Nền tảng ---------- */
 * { box-sizing: border-box; min-width: 0; -webkit-tap-highlight-color: transparent; }
-html, body { margin: 0; overflow-x: hidden; }
+/* Chặn tràn ngang bằng "clip" (KHÔNG dùng hidden trên html/body:
+   trên điện thoại sẽ làm kẹt thao tác vuốt để cuộn ngược lên) */
+html, body { margin: 0; overflow-x: clip; }
+@supports not (overflow: clip) { .app { overflow-x: hidden; } }
 body {
   background: var(--bg);
   color: var(--ink);
   font: 1rem/1.5 var(--font);
   -webkit-font-smoothing: antialiased;
-  overscroll-behavior-y: contain;
 }
 body.no-scroll { overflow: hidden; }
 button, input, textarea, select { font: inherit; color: inherit; }
