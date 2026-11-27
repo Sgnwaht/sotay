@@ -31,6 +31,8 @@ jobs:
           distribution: temurin
           java-version: 17
 
+      # Máy chủ ubuntu-latest của GitHub đã cài sẵn Android SDK (ANDROID_HOME),
+      # nên không dùng action cài SDK bên ngoài (hay lỗi khi Google đổi công cụ).
       - name: Kiểm tra Android SDK có sẵn
         run: |
           echo "ANDROID_HOME=$ANDROID_HOME"
