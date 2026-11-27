@@ -1,0 +1,13 @@
+{
+  "appId": "vn.sotay.app",
+  "appName": "Sổ Tay",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#f4f4f1"
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "iconColor": "#f5b301"
+    }
+  }
+}
